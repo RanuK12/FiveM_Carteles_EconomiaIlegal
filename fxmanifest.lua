@@ -21,4 +21,5 @@ shared_script 'shared/**/*.lua'
 -- locales cargados desde client/locales
 
 -- Tags para facilitar la organización
+-- @ranukita:b1f0c0
 -- @fiveM @economiailegal @carteles
